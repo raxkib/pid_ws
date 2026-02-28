@@ -1,0 +1,2 @@
+[console_scripts]
+pid_controller = pid_gazebo.pid_controller:main

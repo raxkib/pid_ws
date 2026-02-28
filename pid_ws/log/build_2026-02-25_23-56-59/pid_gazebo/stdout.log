@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/pid_gazebo/pid_gazebo.egg-info
+writing ../../build/pid_gazebo/pid_gazebo.egg-info/PKG-INFO
+writing dependency_links to ../../build/pid_gazebo/pid_gazebo.egg-info/dependency_links.txt
+writing entry points to ../../build/pid_gazebo/pid_gazebo.egg-info/entry_points.txt
+writing requirements to ../../build/pid_gazebo/pid_gazebo.egg-info/requires.txt
+writing top-level names to ../../build/pid_gazebo/pid_gazebo.egg-info/top_level.txt
+writing manifest file '../../build/pid_gazebo/pid_gazebo.egg-info/SOURCES.txt'
+reading manifest file '../../build/pid_gazebo/pid_gazebo.egg-info/SOURCES.txt'
+writing manifest file '../../build/pid_gazebo/pid_gazebo.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/rxakib/pid_ws/build/pid_gazebo/build
+creating /home/rxakib/pid_ws/build/pid_gazebo/build/lib
+creating /home/rxakib/pid_ws/build/pid_gazebo/build/lib/pid_gazebo
+copying pid_gazebo/__init__.py -> /home/rxakib/pid_ws/build/pid_gazebo/build/lib/pid_gazebo
+copying pid_gazebo/pid_controller.py -> /home/rxakib/pid_ws/build/pid_gazebo/build/lib/pid_gazebo
+running install
+running install_lib
+creating /home/rxakib/pid_ws/install/pid_gazebo/lib/python3.12/site-packages/pid_gazebo
+copying /home/rxakib/pid_ws/build/pid_gazebo/build/lib/pid_gazebo/__init__.py -> /home/rxakib/pid_ws/install/pid_gazebo/lib/python3.12/site-packages/pid_gazebo
+copying /home/rxakib/pid_ws/build/pid_gazebo/build/lib/pid_gazebo/pid_controller.py -> /home/rxakib/pid_ws/install/pid_gazebo/lib/python3.12/site-packages/pid_gazebo
+byte-compiling /home/rxakib/pid_ws/install/pid_gazebo/lib/python3.12/site-packages/pid_gazebo/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/rxakib/pid_ws/install/pid_gazebo/lib/python3.12/site-packages/pid_gazebo/pid_controller.py to pid_controller.cpython-312.pyc
+running install_data
+creating /home/rxakib/pid_ws/install/pid_gazebo/share/ament_index
+creating /home/rxakib/pid_ws/install/pid_gazebo/share/ament_index/resource_index
+creating /home/rxakib/pid_ws/install/pid_gazebo/share/ament_index/resource_index/packages
+copying resource/pid_gazebo -> /home/rxakib/pid_ws/install/pid_gazebo/share/ament_index/resource_index/packages
+copying package.xml -> /home/rxakib/pid_ws/install/pid_gazebo/share/pid_gazebo
+running install_egg_info
+Copying ../../build/pid_gazebo/pid_gazebo.egg-info to /home/rxakib/pid_ws/install/pid_gazebo/lib/python3.12/site-packages/pid_gazebo-0.0.0-py3.12.egg-info
+running install_scripts
+Installing pid_controller script to /home/rxakib/pid_ws/install/pid_gazebo/lib/pid_gazebo
+writing list of installed files to '/home/rxakib/pid_ws/build/pid_gazebo/install.log'

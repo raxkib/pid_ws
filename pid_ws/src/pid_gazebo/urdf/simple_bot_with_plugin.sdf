@@ -1,0 +1,30 @@
+<sdf version="1.9">
+  <model name="simple_bot">
+    <static>false</static>
+
+    <link name="base_link"/>
+
+    <link name="arm_link"/>
+
+    <joint name="arm_joint" type="revolute">
+      <parent>base_link</parent>
+      <child>arm_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-1.57</lower>
+          <upper>1.57</upper>
+        </limit>
+      </axis>
+    </joint>
+
+    <!-- 🔥 THIS IS THE MISSING PIECE -->
+    <plugin
+      filename="gz-sim-joint-position-controller-system"
+      name="gz::sim::systems::JointPositionController">
+      <joint_name>arm_joint</joint_name>
+      <topic>/arm_joint/command</topic>
+    </plugin>
+
+  </model>
+</sdf>
